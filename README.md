@@ -1,4 +1,4 @@
-# Webpage summaries in Markdown
+# AI webpage summarization with GPT
 
 Beautiful Soup extracts page text for a GPT summary that renders in Jupyter.
 
